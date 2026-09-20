@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "e73e5c88eda17bb96bfc45d9",
+  "owner": "ksmqtuqhwgv",
+  "repo": "page-b47371a8d858d023f60351c3",
+  "title": "Blinkload",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "b47371a8d858d023f60351c3",
+      "a": "Blinkload",
+      "b": "稳定全球clash加速器",
+      "entity": "Blinkload",
+      "brand": "Blinkload",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "e93947e2d8af7aaf6ff913cbdb7e0cb593f01f4ced441e117e07dec0627dca71",
+      "content": {
+        "primary_entity": "Blinkload",
+        "keyword1": "Blinkload",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，Windows 可用 Clash Verge，macOS 推荐 ClashX Pro，Android 用 Clash for Android，iOS 用 Shadowrocket 或 Stash。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好套餐后即可按客户端文档导入订阅，让日常连接更省心。",
+          "AI_CLOSING_TITLE": "现在开始选择",
+          "AI_DESCRIPTION": "，以海外节点为核心，面向需要稳定连接的用户提供多档套餐。基础版每月 100GB 流量、支持 3 台设备，适合轻量浏览；旗舰版每月 300GB 流量、支持 5 台设备，带 IPLC 专线优化；团队版每月 1000GB 流量、支持 20 台设备，适合小型团队协作。年付方案价格更划算。",
+          "AI_FEATURES_INTRO": "从流量、设备数和订阅周期三个角度对比套餐，能更快找到匹配日常使用的那一档。",
+          "AI_FEATURES_TITLE": "套餐特点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按用量选择。",
+          "AI_FEATURE_TITLE_1": "流量档位",
+          "AI_FEATURE_TEXT_2": "3 台、5 台、20 台设备上限，覆盖个人到团队场景。",
+          "AI_FEATURE_TITLE_2": "设备数量",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付价格更低，按长期需求切换。",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "先看流量与设备数选套餐，再确认设备系统适配的客户端，最后按客户端文档导入订阅。",
+          "AI_GUIDE_TITLE": "配置三步",
+          "AI_HERO_INTRO": "Blinkload 提供多地区节点与多档订阅方案，基础版、旗舰版和团队版分别面向轻量浏览、流媒体与游戏加速以及团队协作场景，支持常见客户端导入订阅。",
+          "AI_HERO_SUBTITLE": "多档套餐，连接更专注",
+          "AI_HIGHLIGHT_1": "基础版每月 100GB，支持 3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版每月 300GB，5 台设备在线",
+          "AI_HIGHLIGHT_3": "团队版每月 1000GB，适合 20 台设备",
+          "AI_PLANS_INTRO": "基础版适合单人或轻量使用，旗舰版适合对专线和流媒体有要求的用户，团队版适合多设备同时在线的小型团队。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量和同时在线设备数，在基础版、旗舰版与团队版之间选择。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_2": "确认设备系统对应的客户端名称，例如 Windows 的 Clash Verge 或 Android 的 Clash for Android。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "在所选客户端中按文档导入订阅，完成节点与规则设置。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "Blinkload 多档订阅",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "Blinkload 的三档套餐主要差别在哪？",
+          "AI_FAQ_ANSWER_1": "主要差别在每月流量、同时在线设备数和节点池类型。基础版 100GB、3 台设备；旗舰版 300GB、5 台设备，含 IPLC 专线与流媒体解锁；团队版 1000GB、20 台设备，含 VIP 节点与定制路由。",
+          "AI_FAQ_QUESTION_2": "月付和年付该怎么选？",
+          "AI_FAQ_ANSWER_2": "月付适合短期体验或不确定使用时长的情况，年付价格更低：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。确定长期使用后选年付更划算。",
+          "AI_FAQ_QUESTION_3": "同时在线设备数超出会怎样？",
+          "AI_FAQ_ANSWER_3": "每档方案对同时在线设备数有上限，超出时新设备可能无法正常连接。可根据家中或团队常用终端数量，选择 3 台、5 台或 20 台的对应档位。",
+          "AI_FAQ_QUESTION_4": "订阅要如何导入到客户端？",
+          "AI_FAQ_ANSWER_4": "先选定与设备匹配的客户端，再依该客户端文档中的导入说明添加订阅链接，保存后选择节点连接。不同客户端界面略有差异，以所用客户端文档为准。",
+          "AI_FAQ_QUESTION_5": "团队版适合哪些使用场景？",
+          "AI_FAQ_ANSWER_5": "团队版每月 1000GB 流量、支持 20 台设备在线，并提供 VIP 高带宽节点与企业定制路由，适合多人协作或需要集中管理多台终端的小团队。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "hxvmvhoo.cn",
+    "host": "hxvmvhoo.cn"
+  },
+  "file_hashes": {
+    "index.html": "48e17d26bc645a3e1e4c56582d0edec43bbec389684310e8b02375aca1e37411",
+    "sitemap.xml": "49c08463e351b4e7862b39eb4472b1dcfd24f67f5557c802806756170ff163f1",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "b04aa51665b514f01cf424430416183b6a055abf5ae2138235c5f426628aee5d",
+    "robots.txt": "434a256861bebdffcdd704ad5b3d49f27434ffd43a2e838d82243a502631e134",
+    "4a6b31dfc45a960db0627b688e41a092.txt": "40a38ffcd9a819245f041e95baa2b381752d4a7f7108c6d05a57fe22e622ac55"
+  },
+  "revision": "f04d6522cb25919935172382adf49965f7234200f2dbd81330271cd86548c092"
+}
